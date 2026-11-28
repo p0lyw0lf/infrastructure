@@ -1,6 +1,6 @@
 services:
   rc-wolfgirl-dev:
-    image: hub.docker.com/library/p0lyw0lf/rc-crossposter
+    image: docker.io/p0lyw0lf/rc-crossposter
     container_name: rc-wolfgirl-dev
     network_mode: host
     restart: unless-stopped

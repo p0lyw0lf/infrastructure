@@ -1,6 +1,6 @@
 services:
   bot-crossposter:
-    image: hub.docker.com/library/p0lyw0lf/bot-crossposter
+    image: docker.io/p0lyw0lf/bot-crossposter
     container_name: bot-crossposter
     network_mode: host
     restart: unless-stopped
