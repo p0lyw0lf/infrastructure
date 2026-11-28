@@ -1,8 +1,9 @@
 { pkgs, ... }:
 {
-  pds = pkgs.callPackage (import ../mk-systemd-unit.nix {
+  pds = pkgs.callPackage (import ../mk-podman-systemd-unix.nix {
+    inherit pkgs;
     pname = "pds";
-    package = pkgs.bluesky-pds;
-    serviceTemplateFile = ./pds.service.in;
+    description = "Bluesky PDS run via Podman";
+    composeFile = ./docker-compose.yaml;
   }) { };
 }

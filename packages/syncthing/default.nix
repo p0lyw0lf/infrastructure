@@ -4,7 +4,6 @@
     inherit pkgs;
     pname = "syncthing";
     description = "Syncthing run via Podman";
-    secretEnv = ./secret.env;
     composeFile = ./docker-compose.yml;
   }) { };
 }

@@ -2,7 +2,7 @@
   pkgs,
   pname,
   description,
-  secretEnv,
+  secretEnv ? ./empty-secret.env,
   composeFile,
   subst ? { },
   environment ? { },
