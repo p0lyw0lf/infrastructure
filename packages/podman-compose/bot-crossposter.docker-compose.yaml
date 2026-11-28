@@ -1,0 +1,12 @@
+services:
+  bot-crossposter:
+    image: hub.docker.com/library/p0lyw0lf/bot-crossposter
+    container_name: bot-crossposter
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: ~/.config/sops/age/keys.txt
+        target: /age.txt
+    environment:
+      - SOPS_AGE_KEY_FILE=/age.txt

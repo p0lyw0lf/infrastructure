@@ -14,4 +14,4 @@ done
 
 # Consume the "--" and execute the remaining command
 shift
-"$@"
+exec "$@"

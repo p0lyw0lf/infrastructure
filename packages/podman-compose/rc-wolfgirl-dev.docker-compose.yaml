@@ -1,0 +1,21 @@
+services:
+  rc-wolfgirl-dev:
+    image: hub.docker.com/library/p0lyw0lf/rc-crossposter
+    container_name: rc-wolfgirl-dev
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: ~/.config/sops/age/keys.txt
+        target: /age.txt
+      - type: bind
+        source: /var/opt/syncthing/Notes
+        target: /drafts
+      - type: bind
+        source: /home/ubuntu/wolfgirl.dev
+        target: /website
+    environment:
+      - SANIC_PROXY_SECRET=_rc.wolfgirl.dev
+      - SOPS_AGE_KEY_FILE=/age.txt
+      - RC_DRAFTS_DIR=/drafts
+      - RC_WEBSITE_DIR=/website

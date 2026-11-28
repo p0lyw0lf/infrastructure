@@ -1,14 +1,10 @@
 units:
-{ pkgs, ... }@inp:
-let
-  units-of = unit: builtins.attrValues (import unit inp);
-  all-units = builtins.concatMap units-of units;
-in
+{ pkgs, ... }:
 pkgs.stdenvNoCC.mkDerivation {
   pname = "systemd-units";
   version = "0.1.0";
 
-  buildInputs = all-units;
+  buildInputs = units;
 
   src = null;
   dontUnpack = true;
@@ -17,7 +13,7 @@ pkgs.stdenvNoCC.mkDerivation {
     runHook preInstall
 
     mkdir $out
-    ${builtins.concatStringsSep "\n" (map (unit: "cp ${unit}/*.service $out") all-units)}
+    ${builtins.concatStringsSep "\n" (map (unit: "cp ${unit}/*.service $out") units)}
 
     runHook postInstall
   '';

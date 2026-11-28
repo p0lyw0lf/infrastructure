@@ -1,9 +1,15 @@
-inp: {
-  systemd-user = import ../mk-systemd-unit-collection.nix [
-    ../../packages/crossposter
-    ../../packages/freshrss
-    ../../packages/girl-technology
-    ../../packages/pds
-    ../../packages/syncthing
-  ] inp;
+inp:
+let
+  units = import ../../packages inp;
+in
+{
+  inherit units;
+  systemd-user = import ../mk-systemd-unit-collection.nix (with units; [
+    bot-crossposter
+    freshrss
+    girl-technology
+    pds
+    rc-wolfgirl-dev
+    syncthing
+  ]) inp;
 }
