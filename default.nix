@@ -5,5 +5,5 @@ let
   girl-technology = import sources.girl-technology { inherit pkgs; };
 in
 {
-  devbox = import ./hosts/devbox { inherit pkgs crossposter girl-technology; };
+  devbox-4 = import ./hosts/devbox { inherit pkgs crossposter girl-technology; };
 }

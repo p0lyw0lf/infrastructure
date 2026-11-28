@@ -9,6 +9,7 @@
 }:
 let
   podman-compose = pkgs.podman-compose;
+  podman = pkgs.podman;
 in
 import ./mk-systemd-unit.nix {
   inherit pname environment;
@@ -21,8 +22,9 @@ import ./mk-systemd-unit.nix {
       description
       secretEnv
       composeFile
-      podman-compose
       ;
+
+    podman-compose = "${podman-compose}/bin/podman-compose --podman-path ${podman}/bin/podman";
     withSecretEnv = ../with_secret_env.sh;
   };
 }

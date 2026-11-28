@@ -11,4 +11,4 @@ Type=simple
 Restart=always
 RestartSec=1
 WorkingDirectory=@girl-technology@
-ExecStart=@girl-technology@/bin/girl_technology_server
+ExecStart=@girl-technology@/bin/girl_technology

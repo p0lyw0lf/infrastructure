@@ -6,9 +6,9 @@
 # much too complex.)
 
 folders=(
-	/pds                    # Backs up pds.service
-	/var/lib/docker/volumes # Backs up freshrss.service
-	/var/lib/postgresql     # Backs up girl.technology.service
+	/pds                # Backs up pds.service
+	/home/ubuntu/.local/share/containers/storage/volumes # Backs up freshrss.service
+	/var/lib/postgresql # Backs up girl.technology.service
 	# crossposter.service & rc.wolfgirl.dev.service are backed up by syncthing
 )
 
