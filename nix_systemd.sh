@@ -3,7 +3,7 @@
 DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 
 echo "=== BUILDING ==="
-UNIT_FOLDER="$(nix build --file "${DIR}/../default.nix" "$(hostname).systemd-user" --print-out-paths)"
+UNIT_FOLDER="$(nix build --file "${DIR}/default.nix" "$(hostname).systemd-user" --print-out-paths)"
 
 echo "=== LINKING ==="
 for unit in "${UNIT_FOLDER}"/*.service; do

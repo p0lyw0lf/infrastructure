@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "5f98aa49079ed7e176fac214e13e03fdce13da56",
-      "url": "https://github.com/p0lyw0lf/crossposter/archive/5f98aa49079ed7e176fac214e13e03fdce13da56.tar.gz",
-      "hash": "sha256-MBjX4WiUbnGSIJUba+U3Ipl3f8SOmBlVIesb0TbDIKw="
+      "revision": "070a93fd69f62add39b98be94871262e49f07e1b",
+      "url": "https://github.com/p0lyw0lf/crossposter/archive/070a93fd69f62add39b98be94871262e49f07e1b.tar.gz",
+      "hash": "sha256-vzmJmXmWu0ErMVxrR7pL2SnYthyAtbdCV6fsTbFyuWI="
     },
     "girl-technology": {
       "type": "Git",

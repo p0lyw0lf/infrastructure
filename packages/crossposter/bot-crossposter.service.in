@@ -1,0 +1,14 @@
+[Unit]
+Description=Crossposter from Discord to Mastodon And My Blog
+After=network.target
+StartLimitIntervalSec=0
+
+[Install]
+WantedBy=default.target
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+WorkingDirectory=@bot-crossposter@
+ExecStart=@bot-crossposter@/bin/bot-crossposter

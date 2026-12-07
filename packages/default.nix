@@ -1,6 +1,7 @@
 { pkgs, ... }@inp:
 let
   dirs = [
+    ./crossposter
     ./girl-technology
     ./podman-compose
   ];
